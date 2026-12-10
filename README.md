@@ -83,7 +83,7 @@ Tools & Technologies
 
 📫 Connect With Me
 
-* LinkedIn: https://www.linkedin.com/in/rishab-raj-mk-630264187/
+* LinkedIn: www.linkedin.com/in/rishab-raj-mk-cybersec
 * GitHub: https://github.com/rishabraj-21/rishabraj-21
 * Email: rishabarjun21@gmail.com
 
